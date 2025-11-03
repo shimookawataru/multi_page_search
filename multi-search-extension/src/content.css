@@ -1,0 +1,18 @@
+/* 検索UIのスタイル */
+#custom-search-ui {
+    position: fixed;
+    top: 10px;
+    right: 10px;
+    background-color: #fff;
+    border: 1px solid #ccc;
+    padding: 10px;
+    z-index: 10000;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    font-family: Arial, sans-serif;
+}
+
+/* ハイライトのスタイル */
+.search-highlight {
+    background-color: yellow;
+    color: black;
+}
